@@ -54,7 +54,7 @@ export const logIn = (data: { id: string, password: string }): ThunkAction => { 
       }, 2000);
       // axios.post().then().catch()으로 나중에 대체
     } catch (e) {
-      dispatch(logInFailure(e));
+      dispatch(logInFailure(e instanceof Error ? e : new Error(String(e))));
     }
   };
 };
