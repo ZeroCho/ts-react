@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
     "strict": true,
+    "paths": { "react": ["./node_modules/@types/react"] },
     "lib": ["es2020", "dom"],
     "jsx": "react",
     "esModuleInterop": true

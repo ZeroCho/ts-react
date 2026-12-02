@@ -35,7 +35,7 @@ class RSP extends Component<{}, State> {
     interval: number | null = null;
 
     componentDidMount() { // 컴포넌트가 첫 렌더링된 후, 여기에 비동기 요청을 많이 해요
-        this.interval = setInterval(this.changeHand, 100);
+        this.interval = window.setInterval(this.changeHand, 100);
     }
 
     componentWillUnmount() { // 컴포넌트가 제거되기 직전, 비동기 요청 정리를 많이 해요

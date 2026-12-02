@@ -1,6 +1,6 @@
 import * as React from 'react';
-import * as ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
 
 import Games from './Games';
 
-ReactDOM.render(<Games />, document.querySelector('#root'));
+createRoot(document.getElementById('root')!).render(<Games />);
