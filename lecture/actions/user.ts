@@ -60,7 +60,7 @@ export const logIn = (data: { id: string, password: string }): ThunkAction => {
                 dispatch(addPost(''));
             }, 1000)
         } catch (err) {
-            dispatch(logInFailure(err));
+            dispatch(logInFailure(err instanceof Error ? err : new Error(String(err))));
         }
     }
 };

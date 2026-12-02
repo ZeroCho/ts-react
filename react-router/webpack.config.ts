@@ -13,6 +13,7 @@ const config: Configuration = {
   mode: 'development',
   devtool: 'eval',
   resolve: {
+    alias: { react: path.resolve(__dirname, 'node_modules/react') },
     extensions: ['.js', '.jsx', '.tsx', '.ts'],
   },
   entry: {
